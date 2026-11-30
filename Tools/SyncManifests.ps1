@@ -113,6 +113,7 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 try {
+    if ($env:SYNC_GH_TOKEN) { $env:GH_TOKEN = $env:SYNC_GH_TOKEN }
     $prUrl = gh pr create `
         --title $CommitMessage `
         --body-file $prBodyFile `
