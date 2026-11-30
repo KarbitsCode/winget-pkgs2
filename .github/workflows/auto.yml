@@ -13,6 +13,7 @@ jobs:
     timeout-minutes: 120
     permissions:
       contents: write
+      pull-requests: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7.0.1
@@ -23,7 +24,7 @@ jobs:
       - name: Checkout upstream repository
         uses: actions/checkout@v7.0.1
         with:
-          repository: microsoft/winget-pkgs
+          repository: KarbitsCode/winget-pkgs
           path: winget-pkgs
           fetch-depth: 0
 
@@ -100,6 +101,7 @@ jobs:
         env:
           PYTHONIOENCODING: utf-8
           GH_TOKEN: ${{ secrets.WINGET_TOKEN }}
+          SYNC_GH_TOKEN: ${{ github.token }}
         run: |
           # https://github.com/PowerShell/PowerShell/issues/14100
           $env:PSModulePath = "C:\Windows\System32\WindowsPowerShell\v1.0\Modules"
