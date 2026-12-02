@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.SyslogServer
 PackageVersion: 2.4.0.0
@@ -14,8 +14,7 @@ PackageUrl: https://vovsoft.com/software/syslog-server/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/syslog-server/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: By using Vovsoft Syslog Server, you can view and archive 
-  syslog messages in real-time.
+ShortDescription: By using Vovsoft Syslog Server, you can view and archive syslog messages in real-time.
 Description: |-
   Network devices send syslog messages about any number of events. These can be informational messages, such as user login events, or they can be critical messages, like a failure.
 
@@ -25,13 +24,6 @@ Description: |-
 Tags:
 - Server
 - Syslog
-ReleaseNotesUrl: https://vovsoft.com/version-history/syslog-server/
-PurchaseUrl: https://vovsoft.com/purchase/syslog-server/
-Documentations:
-- DocumentLabel: Syslog Server Help
-  DocumentUrl: https://vovsoft.com/help/syslog-server/
-ManifestType: defaultLocale
-ManifestVersion: 1.12.0
 ReleaseNotes: |-
   Syslog Server 2.4 (2022-11-25)
   - Supported portable deployment
@@ -39,3 +31,10 @@ ReleaseNotes: |-
   - Fixed some high-DPI issues
   - New icon
   - Improved UI
+ReleaseNotesUrl: https://vovsoft.com/version-history/syslog-server/
+PurchaseUrl: https://vovsoft.com/purchase/syslog-server/
+Documentations:
+- DocumentLabel: Syslog Server Help
+  DocumentUrl: https://vovsoft.com/help/syslog-server/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

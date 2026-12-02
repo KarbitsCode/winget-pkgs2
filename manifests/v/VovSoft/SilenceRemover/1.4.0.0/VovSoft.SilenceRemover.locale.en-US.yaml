@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.8.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.SilenceRemover
 PackageVersion: 1.4.0.0
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/silence-remover/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/silence-remover/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Silence Remover is a Windows software designed to 
-  simplify audio editing by automatically removing unwanted pauses and silent 
-  segments from your recordings.
+ShortDescription: Vovsoft Silence Remover is a Windows software designed to simplify audio editing by automatically removing unwanted pauses and silent segments from your recordings.
 Description: |-
   Vovsoft Silence Remover is a Windows software designed to simplify audio editing by automatically removing unwanted pauses and silent segments from your recordings. Whether you’re a podcaster striving for smooth narration or a vlogger aiming for seamless video voiceovers, Silence Remover helps you achieve professional-quality results effortlessly.
 
@@ -37,12 +35,12 @@ Tags:
 - Audio
 - Remover
 - Silence
+ReleaseNotes: |-
+  Silence Remover 1.4 (2026-04-13)
+  - Added "Audio Bitrate" setting
 ReleaseNotesUrl: https://vovsoft.com/version-history/silence-remover/
 Documentations:
 - DocumentLabel: Silence Remover Help
   DocumentUrl: https://vovsoft.com/help/silence-remover/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  Silence Remover 1.4 (2026-04-13)
-  - Added "Audio Bitrate" setting
+ManifestVersion: 1.28.0

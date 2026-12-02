@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.PreventComputerSleep
 PackageVersion: 1.3.0.0
@@ -14,8 +14,7 @@ PackageUrl: https://vovsoft.com/software/prevent-computer-sleep/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/prevent-computer-sleep/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Prevent Computer Sleep is a simple yet powerful tool 
-  designed to keep your PC awake by simulating keypresses at regular intervals.
+ShortDescription: Vovsoft Prevent Computer Sleep is a simple yet powerful tool designed to keep your PC awake by simulating keypresses at regular intervals.
 Description: |-
   Vovsoft Prevent Computer Sleep is a simple yet powerful tool designed to keep your PC awake by simulating keypresses at regular intervals. Whether you're running important tasks, watching videos, or giving a presentation, this software ensures that your computer doesn't go into sleep mode or lock the screen due to inactivity.
 
@@ -34,12 +33,12 @@ Tags:
 - Sleep
 - System
 - Tools
+ReleaseNotes: |-
+  Prevent Computer Sleep 1.3 (2026-09-10)
+  - Fixed "Auto-Start at Startup" issue
 ReleaseNotesUrl: https://vovsoft.com/version-history/prevent-computer-sleep/
 Documentations:
 - DocumentLabel: Prevent Computer Sleep Help
   DocumentUrl: https://vovsoft.com/help/prevent-computer-sleep/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  Prevent Computer Sleep 1.3 (2026-09-10)
-  - Fixed "Auto-Start at Startup" issue
+ManifestVersion: 1.28.0

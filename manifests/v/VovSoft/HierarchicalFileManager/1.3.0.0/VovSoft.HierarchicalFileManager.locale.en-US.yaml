@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.HierarchicalFileManager
 PackageVersion: 1.3.0.0
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/hierarchical-file-manager/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/hierarchical-file-manager/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Hierarchical File Manager is a simple file management 
-  utility that aims to bring the convenience of column-view browsing, similar to
-  Mac's Finder, to Windows users.
+ShortDescription: Vovsoft Hierarchical File Manager is a simple file management utility that aims to bring the convenience of column-view browsing, similar to Mac's Finder, to Windows users.
 Description: |-
   Vovsoft Hierarchical File Manager is a simple file management utility that aims to bring the convenience of column-view browsing, similar to Mac's Finder, to Windows users. This easy-to-use application organizes folders and files in a horizontal, multi-pane layout where each directory level appears in its own column, helping users better understand their folder structure.
 
@@ -25,14 +23,8 @@ Description: |-
   Its column view layout could be particularly useful when working with nested folders, whether you're organizing documents, managing project files, or just trying to keep your files tidy.
 Tags:
 - File
-- Manager
 - Management
-ReleaseNotesUrl: https://vovsoft.com/version-history/hierarchical-file-manager/
-Documentations:
-- DocumentLabel: Hierarchical File Manager Help
-  DocumentUrl: https://vovsoft.com/help/hierarchical-file-manager/
-ManifestType: defaultLocale
-ManifestVersion: 1.12.0
+- Manager
 ReleaseNotes: |-
   Hierarchical File Manager 1.3 (2026-08-26)
   - Added the ability to resize columns
@@ -40,3 +32,9 @@ ReleaseNotes: |-
   - Fixed file/directory rename issue
   - Fixed some memory leaks
   - Fixed some high-DPI issues
+ReleaseNotesUrl: https://vovsoft.com/version-history/hierarchical-file-manager/
+Documentations:
+- DocumentLabel: Hierarchical File Manager Help
+  DocumentUrl: https://vovsoft.com/help/hierarchical-file-manager/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

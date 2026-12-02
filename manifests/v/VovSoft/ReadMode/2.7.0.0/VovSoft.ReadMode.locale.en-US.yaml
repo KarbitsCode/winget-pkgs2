@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.ReadMode
 PackageVersion: 2.7.0.0
@@ -14,10 +14,7 @@ PackageUrl: https://vovsoft.com/software/read-mode/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/read-mode/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Read Mode is a reading mode application for your 
-  desktop or laptop PC. It removes everything that is unnecessary and present 
-  only the text. You can make blog posts, articles and webpages clean and easy 
-  to read.
+ShortDescription: Vovsoft Read Mode is a reading mode application for your desktop or laptop PC. It removes everything that is unnecessary and present only the text. You can make blog posts, articles and webpages clean and easy to read.
 Description: |-
   Vovsoft Read Mode is a reading mode application for your desktop or laptop PC. It removes everything that is unnecessary and present only the text. You can make blog posts, articles and webpages clean and easy to read.
 
@@ -35,13 +32,13 @@ Tags:
 - Reading
 - Text
 - Text-To-Speech
+ReleaseNotes: |-
+  Read Mode 2.7 (2025-10-06)
+  - Improved style colors and font
 ReleaseNotesUrl: https://vovsoft.com/version-history/read-mode/
 PurchaseUrl: https://vovsoft.com/purchase/read-mode/
 Documentations:
 - DocumentLabel: Read Mode Help
   DocumentUrl: https://vovsoft.com/help/read-mode/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  Read Mode 2.7 (2025-10-06)
-  - Improved style colors and font
+ManifestVersion: 1.28.0

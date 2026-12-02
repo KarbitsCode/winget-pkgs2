@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.CSVtoSQLConverter
 PackageVersion: 2.1.0.0
@@ -14,10 +14,7 @@ PackageUrl: https://vovsoft.com/software/csv-to-sql-converter/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/csv-to-sql-converter/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Convert CSV files to SQL files. A comma-separated values (CSV)
-  file is a delimited text file that uses a comma to separate values. Each line 
-  of the file is a data record. Each record consists of one or more fields, 
-  separated by commas.
+ShortDescription: Convert CSV files to SQL files. A comma-separated values (CSV) file is a delimited text file that uses a comma to separate values. Each line of the file is a data record. Each record consists of one or more fields, separated by commas.
 Description: |-
   A comma-separated values (CSV) file is a delimited text file that uses a comma to separate values. Each line of the file is a data record. Each record consists of one or more fields, separated by commas. CSV files are used by Microsoft Excel and other office products.
 
@@ -38,13 +35,13 @@ Tags:
 - Converter
 - Database
 - SQL
+ReleaseNotes: |-
+  CSV to SQL Converter 2.1 (2023-08-11)
+  - Improved UI
 ReleaseNotesUrl: https://vovsoft.com/version-history/csv-to-sql-converter/
 PurchaseUrl: https://vovsoft.com/purchase/csv-to-sql-converter/
 Documentations:
 - DocumentLabel: CSV to SQL Converter Help
   DocumentUrl: https://vovsoft.com/help/csv-to-sql-converter/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  CSV to SQL Converter 2.1 (2023-08-11)
-  - Improved UI
+ManifestVersion: 1.28.0

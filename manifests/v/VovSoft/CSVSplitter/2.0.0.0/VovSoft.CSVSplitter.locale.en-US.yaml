@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.8.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.CSVSplitter
 PackageVersion: 2.0.0.0
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/csv-splitter/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/csv-splitter/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft CSV Splitter is a simple and easy to use tool for your
-  CSV spreadsheet files. It can help you effortlessly split a large CSV file 
-  into multiple smaller files, to the location you specify.
+ShortDescription: Vovsoft CSV Splitter is a simple and easy to use tool for your CSV spreadsheet files. It can help you effortlessly split a large CSV file into multiple smaller files, to the location you specify.
 Description: |-
   Vovsoft CSV Splitter is a simple and easy to use tool for your CSV spreadsheet files. It can help you effortlessly split a large CSV file into multiple smaller files, to the location you specify. You can split CSV files, whether they are small or huge (exceeding 1 gigabyte) in size, into smaller CSV files.
 
@@ -26,16 +24,16 @@ Description: |-
 Tags:
 - CSV
 - Splitter
-ReleaseNotesUrl: https://vovsoft.com/version-history/csv-splitter/
-PurchaseUrl: https://vovsoft.com/purchase/csv-splitter/
-Documentations:
-- DocumentLabel: CSV Splitter Help
-  DocumentUrl: https://vovsoft.com/help/csv-splitter/
-ManifestType: defaultLocale
-ManifestVersion: 1.12.0
 ReleaseNotes: |-
   CSV Splitter 2.0 (2024-06-11)
   - Supported XLS and XLSX input files
   - Added "Output File Extension" setting
   - Improved settings.ini handling
   - Fixed AllowMultiSelect bug in "Select Output Folder"
+ReleaseNotesUrl: https://vovsoft.com/version-history/csv-splitter/
+PurchaseUrl: https://vovsoft.com/purchase/csv-splitter/
+Documentations:
+- DocumentLabel: CSV Splitter Help
+  DocumentUrl: https://vovsoft.com/help/csv-splitter/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

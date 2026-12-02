@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/bulk-barcode-generator/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/bulk-barcode-generator/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Bulk Barcode Generator is a powerful desktop 
-  application that allows you to create thousands of barcodes from plain-text 
-  data in batch mode.
+ShortDescription: Vovsoft Bulk Barcode Generator is a powerful desktop application that allows you to create thousands of barcodes from plain-text data in batch mode.
 Description: |-
   Vovsoft Bulk Barcode Generator is a powerful desktop application that allows you to create thousands of barcodes from plain-text data in batch mode.
 
@@ -33,13 +31,6 @@ Tags:
 - Generator
 - Maxicode
 - QR-Code
-ReleaseNotesUrl: https://vovsoft.com/version-history/bulk-barcode-generator/
-PurchaseUrl: https://vovsoft.com/purchase/bulk-barcode-generator/
-Documentations:
-- DocumentLabel: Bulk Barcode Generator Help
-  DocumentUrl: https://vovsoft.com/help/bulk-barcode-generator/
-ManifestType: defaultLocale
-ManifestVersion: 1.28.0
 ReleaseNotes: |-
   Bulk Barcode Generator 1.2 (2026-11-24)
   - Added support for loading CSV, XLS, XLSX files
@@ -48,3 +39,10 @@ ReleaseNotes: |-
   - Added "Print All Barcodes (One Barcode Per Page)"
   - Added "Print All Barcodes (Grid Layout)"
   - Fixed "Change Text Font" button
+ReleaseNotesUrl: https://vovsoft.com/version-history/bulk-barcode-generator/
+PurchaseUrl: https://vovsoft.com/purchase/bulk-barcode-generator/
+Documentations:
+- DocumentLabel: Bulk Barcode Generator Help
+  DocumentUrl: https://vovsoft.com/help/bulk-barcode-generator/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

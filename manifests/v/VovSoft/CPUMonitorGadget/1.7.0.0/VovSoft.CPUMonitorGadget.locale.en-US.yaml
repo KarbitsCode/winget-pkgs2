@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.CPUMonitorGadget
 PackageVersion: 1.7.0.0
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/cpu-monitor-gadget/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/cpu-monitor-gadget/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Simple little gadget for monitoring CPU performance from your 
-  desktop. It displays a real-time graph of CPU performance as well as current 
-  usage indicator. Features include user defined colors, transparency.
+ShortDescription: Simple little gadget for monitoring CPU performance from your desktop. It displays a real-time graph of CPU performance as well as current usage indicator. Features include user defined colors, transparency.
 Description: |-
   CPU Monitor Gadget is a simple little gadget for monitoring CPU performance from your desktop. It displays current CPU usage with a real-time graph. Features include user defined colors and transparency. It comes integrated with a sophisticated processor detection toolkit which provides CPU information.
 
@@ -29,14 +27,14 @@ Tags:
 - Desktop
 - Gadget
 - Monitor
-ReleaseNotesUrl: https://vovsoft.com/version-history/cpu-monitor-gadget/
-Documentations:
-- DocumentLabel: CPU Monitor Gadget Help
-  DocumentUrl: https://vovsoft.com/help/cpu-monitor-gadget/
-ManifestType: defaultLocale
-ManifestVersion: 1.12.0
 ReleaseNotes: |-
   CPU Monitor Gadget 1.7 (2023-01-22)
   - Allowed multiple instances
   - Fixed background color bug
   - New icon
+ReleaseNotesUrl: https://vovsoft.com/version-history/cpu-monitor-gadget/
+Documentations:
+- DocumentLabel: CPU Monitor Gadget Help
+  DocumentUrl: https://vovsoft.com/help/cpu-monitor-gadget/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

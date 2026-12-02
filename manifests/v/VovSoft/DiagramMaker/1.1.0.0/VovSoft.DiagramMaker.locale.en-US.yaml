@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.DiagramMaker
 PackageVersion: 1.1.0.0
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/diagram-maker/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/diagram-maker/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Diagram Maker is a free diagramming and flowchart maker 
-  software. You can create organization, relationship hierarchy and structure 
-  charts.
+ShortDescription: Diagram Maker is a free diagramming and flowchart maker software. You can create organization, relationship hierarchy and structure charts.
 Description: |-
   Vovsoft Diagram Maker is a free diagramming application and flowchart maker software. You can add, drag-and-drop shapes, create graphs, organization charts (org chart), relationship hierarchy charts and structure charts. You can also use it to generate circuit and network diagrams.
 
@@ -33,12 +31,6 @@ Tags:
 - Flowchart
 - Graph
 - Mindmap
-ReleaseNotesUrl: https://vovsoft.com/version-history/diagram-maker/
-Documentations:
-- DocumentLabel: Diagram Maker Help
-  DocumentUrl: https://vovsoft.com/help/diagram-maker/
-ManifestType: defaultLocale
-ManifestVersion: 1.12.0
 ReleaseNotes: |-
   Diagram Maker 1.1 (2024-02-26)
   - Added "Reset to Defaults"
@@ -46,3 +38,9 @@ ReleaseNotes: |-
   - Changed default font
   - Improved installer
   - Fixed some high-DPI issues
+ReleaseNotesUrl: https://vovsoft.com/version-history/diagram-maker/
+Documentations:
+- DocumentLabel: Diagram Maker Help
+  DocumentUrl: https://vovsoft.com/help/diagram-maker/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

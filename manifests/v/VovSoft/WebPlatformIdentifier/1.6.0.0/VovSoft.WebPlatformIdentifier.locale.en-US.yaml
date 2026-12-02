@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.8.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.WebPlatformIdentifier
 PackageVersion: 1.6.0.0
@@ -14,10 +14,7 @@ PackageUrl: https://vovsoft.com/software/web-platform-identifier/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/web-platform-identifier/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Web Platform Identifier is a powerful program, 
-  designed for desktop and laptop computers, that automatically recognizes 
-  websites based on their platform such as WordPress, Shopify, vBulletin and 
-  hundreds more.
+ShortDescription: Vovsoft Web Platform Identifier is a powerful program, designed for desktop and laptop computers, that automatically recognizes websites based on their platform such as WordPress, Shopify, vBulletin and hundreds more.
 Description: |-
   Vovsoft Web Platform Identifier is a powerful program, designed for desktop and laptop computers, that automatically recognizes websites based on their platform such as WordPress, Shopify, vBulletin and hundreds more.
 
@@ -27,13 +24,13 @@ Description: |-
 Tags:
 - Internet
 - Tools
+ReleaseNotes: |-
+  Web Platform Identifier 1.6 (2026-02-28)
+  - Fixed some high-DPI issues
 ReleaseNotesUrl: https://vovsoft.com/version-history/web-platform-identifier/
 PurchaseUrl: https://vovsoft.com/purchase/web-platform-identifier/
 Documentations:
 - DocumentLabel: Web Platform Identifier Help
   DocumentUrl: https://vovsoft.com/help/web-platform-identifier/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  Web Platform Identifier 1.6 (2026-02-28)
-  - Fixed some high-DPI issues
+ManifestVersion: 1.28.0
