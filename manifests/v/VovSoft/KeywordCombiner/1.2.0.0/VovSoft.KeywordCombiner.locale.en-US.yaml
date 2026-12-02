@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.8.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.KeywordCombiner
 PackageVersion: 1.2.0.0
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/keyword-combiner/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/keyword-combiner/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Keyword Combiner is an easy to use software tool for 
-  effortlessly fusing and mixing keywords to create compelling keyword 
-  combinations.
+ShortDescription: Vovsoft Keyword Combiner is an easy to use software tool for effortlessly fusing and mixing keywords to create compelling keyword combinations.
 Description: |-
   Vovsoft Keyword Combiner is an easy to use software tool for effortlessly fusing and mixing keywords to create compelling keyword combinations. Whether you're a digital marketer optimizing Google AdWords campaigns or seeking the perfect domain name for your online venture, this program is the ultimate solution.
 
@@ -30,13 +28,13 @@ Tags:
 - Keyword
 - Mixing
 - Words
+ReleaseNotes: |-
+  Keyword Combiner 1.2 (2024-07-31)
+  - Added "Number List" to Insert menu
 ReleaseNotesUrl: https://vovsoft.com/version-history/keyword-combiner/
 PurchaseUrl: https://vovsoft.com/purchase/keyword-combiner/
 Documentations:
 - DocumentLabel: Keyword Combiner Help
   DocumentUrl: https://vovsoft.com/help/keyword-combiner/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  Keyword Combiner 1.2 (2024-07-31)
-  - Added "Number List" to Insert menu
+ManifestVersion: 1.28.0

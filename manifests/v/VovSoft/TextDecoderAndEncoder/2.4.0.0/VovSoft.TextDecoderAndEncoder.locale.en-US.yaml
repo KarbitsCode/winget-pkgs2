@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.8.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.TextDecoderAndEncoder
 PackageVersion: 2.4.0.0
@@ -14,8 +14,7 @@ PackageUrl: https://vovsoft.com/software/text-decoder-and-encoder/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/text-decoder-and-encoder/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Text Decoder and Encoder is an easy to use tool 
-  designed for encoding and decoding text.
+ShortDescription: Vovsoft Text Decoder and Encoder is an easy to use tool designed for encoding and decoding text.
 Description: |-
   Vovsoft Text Decoder and Encoder is an easy to use tool designed for encoding and decoding text. This user-friendly application simplifies the process of text transformation, supporting a variety of widely-used encoding algorithms, including:
   - Base64
@@ -37,12 +36,12 @@ Tags:
 - Encoder
 - Text
 - Unicode
+ReleaseNotes: |-
+  Text Decoder And Encoder 2.4 (2026-02-14)
+  - Added "Unix Timestamp (Epoch)"
 ReleaseNotesUrl: https://vovsoft.com/version-history/text-decoder-and-encoder/
 Documentations:
 - DocumentLabel: Text Decoder And Encoder Help
   DocumentUrl: https://vovsoft.com/help/text-decoder-and-encoder/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  Text Decoder And Encoder 2.4 (2026-02-14)
-  - Added "Unix Timestamp (Epoch)"
+ManifestVersion: 1.28.0

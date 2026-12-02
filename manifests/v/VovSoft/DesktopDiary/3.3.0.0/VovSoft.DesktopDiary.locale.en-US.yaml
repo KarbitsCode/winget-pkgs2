@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.DesktopDiary
 PackageVersion: 3.3.0.0
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/desktop-diary/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/desktop-diary/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Desktop Diary is a handy journal application that 
-  enables you to lock your personal account with a password, preventing others 
-  from accessing your private data.
+ShortDescription: Vovsoft Desktop Diary is a handy journal application that enables you to lock your personal account with a password, preventing others from accessing your private data.
 Description: |-
   Vovsoft Desktop Diary is a handy journal application that enables you to lock your personal account with a password, preventing others from accessing your private data. You can use it to write your memories, as well as save important appointments. It's a daily journal software for Windows that allows you to save your daily notes efficiently on your desktop or laptop computer.
 
@@ -34,13 +32,13 @@ Tags:
 - Diary
 - Journal
 - PIMS
+ReleaseNotes: |-
+  Desktop Diary 3.3 (2026-07-27)
+  - Improved email validation
 ReleaseNotesUrl: https://vovsoft.com/version-history/desktop-diary/
 PurchaseUrl: https://vovsoft.com/purchase/desktop-diary/
 Documentations:
 - DocumentLabel: Desktop Diary Help
   DocumentUrl: https://vovsoft.com/help/desktop-diary/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  Desktop Diary 3.3 (2026-07-27)
-  - Improved email validation
+ManifestVersion: 1.28.0

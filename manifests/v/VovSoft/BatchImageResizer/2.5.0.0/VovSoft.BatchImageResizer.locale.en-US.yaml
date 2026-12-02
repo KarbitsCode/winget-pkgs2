@@ -1,4 +1,4 @@
-# Created using wingetcreate 1.28.1.0
+# Created with komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.BatchImageResizer
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/batch-image-resizer/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/batch-image-resizer/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Easily resize images, photos and pictures with this 
-  lightweight mass image resizer software. Simple and powerful, it resizes and 
-  converts images, one by one or in batch mode. Images can be resized in bulk.
+ShortDescription: Easily resize images, photos and pictures with this lightweight mass image resizer software. Simple and powerful, it resizes and converts images, one by one or in batch mode. Images can be resized in bulk.
 Description: |-
   Easily resize images, photos and pictures with this lightweight mass image resizer software. Simple and powerful, it resizes and converts images, one by one or in batch mode. Images can be resized in bulk.
 
@@ -31,6 +29,10 @@ Tags:
 - Photo
 - Picture
 - Resizer
+ReleaseNotes: |-
+  Batch Image Resizer 2.5 (2026-11-16)
+  - Added "Quality" setting
+  - Improved error messages
 ReleaseNotesUrl: https://vovsoft.com/version-history/batch-image-resizer/
 PurchaseUrl: https://vovsoft.com/purchase/batch-image-resizer/
 Documentations:
@@ -38,7 +40,3 @@ Documentations:
   DocumentUrl: https://vovsoft.com/help/batch-image-resizer/
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
-ReleaseNotes: |-
-  Batch Image Resizer 2.5 (2026-11-16)
-  - Added "Quality" setting
-  - Improved error messages

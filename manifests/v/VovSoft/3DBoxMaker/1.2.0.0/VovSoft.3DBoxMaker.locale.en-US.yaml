@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/3d-box-maker/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/3d-box-maker/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft 3D Box Maker is a lightweight and easy-to-use tool for
-  creating 3D covers and boxshots for software, eBooks, games, and other digital
-  products.
+ShortDescription: Vovsoft 3D Box Maker is a lightweight and easy-to-use tool for creating 3D covers and boxshots for software, eBooks, games, and other digital products.
 Description: |-
   Vovsoft 3D Box Maker is a lightweight and easy-to-use tool for creating 3D covers and boxshots for software, eBooks, games, and other digital products. A well-designed product cover can make a small but meaningful difference in how your product is perceived, and this program aims to make that process simple and approachable.
 
@@ -29,12 +27,12 @@ Tags:
 - Boxshot
 - Cover
 - Create
+ReleaseNotes: |-
+  3D Box Maker 1.2 (2026-11-25)
+  - Added support for rotating with the mouse
 ReleaseNotesUrl: https://vovsoft.com/version-history/3d-box-maker/
 Documentations:
 - DocumentLabel: 3D Box Maker Help
   DocumentUrl: https://vovsoft.com/help/3d-box-maker/
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
-ReleaseNotes: |-
-  3D Box Maker 1.2 (2026-11-25)
-  - Added support for rotating with the mouse

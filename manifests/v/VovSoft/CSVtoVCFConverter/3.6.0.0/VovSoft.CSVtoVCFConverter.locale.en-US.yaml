@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.8.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.CSVtoVCFConverter
 PackageVersion: 3.6.0.0
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/csv-to-vcf-converter/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/csv-to-vcf-converter/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft CSV to VCF Converter is an easy to use VCF generator 
-  software that can convert CSV files (created by Microsoft Excel or other 
-  compatible office software) to VCF vCard files.
+ShortDescription: Vovsoft CSV to VCF Converter is an easy to use VCF generator software that can convert CSV files (created by Microsoft Excel or other compatible office software) to VCF vCard files.
 Description: |-
   Vovsoft CSV to VCF Converter is an easy to use VCF generator software that can convert CSV files (created by Microsoft Excel or other compatible office software) to VCF vCard files.
 
@@ -34,15 +32,15 @@ Tags:
 - Excel
 - VCF
 - vCard
+ReleaseNotes: |-
+  CSV to VCF Converter 3.6 (2025-09-13)
+  - Added "Skip First Row (Header)" setting
+  - Added MessageBox after finishing "Export to Folder as Individual VCF Files"
+  - Improved N field compatibility
 ReleaseNotesUrl: https://vovsoft.com/version-history/csv-to-vcf-converter/
 PurchaseUrl: https://vovsoft.com/purchase/csv-to-vcf-converter/
 Documentations:
 - DocumentLabel: CSV to VCF Converter Help
   DocumentUrl: https://vovsoft.com/help/csv-to-vcf-converter/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  CSV to VCF Converter 3.6 (2025-09-13)
-  - Added "Skip First Row (Header)" setting
-  - Added MessageBox after finishing "Export to Folder as Individual VCF Files"
-  - Improved N field compatibility
+ManifestVersion: 1.28.0

@@ -17,12 +17,12 @@ ShortDescription: Unofficial Telegram Desktop
 Moniker: 64gram
 Tags:
 - telegram
-ReleaseNotesUrl: https://github.com/TDesktop-x64/tdesktop/releases/tag/v1.2.12
-ManifestType: defaultLocale
-ManifestVersion: 1.28.0
 ReleaseNotes: |-
   v1.2.12 (TDesktop v7.4.1)
   - [Fix] duplicate reaction
   - [Fix] discussion button
   - [Fix] View message
   - [Fix] chat id position (2nd attempt)
+ReleaseNotesUrl: https://github.com/TDesktop-x64/tdesktop/releases/tag/v1.2.12
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

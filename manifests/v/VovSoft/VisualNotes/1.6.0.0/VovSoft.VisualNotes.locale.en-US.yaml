@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.VisualNotes
 PackageVersion: 1.6.0.0
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/visual-notes/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/visual-notes/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: This software allows you to create new notes simply by 
-  clicking anywhere on the window, providing a seamless and intuitive 
-  note-taking experience.
+ShortDescription: This software allows you to create new notes simply by clicking anywhere on the window, providing a seamless and intuitive note-taking experience.
 Description: |-
   Experience the convenience of having all your notes on a single screen with Vovsoft Visual Notes. This software allows you to create new notes simply by clicking anywhere on the window, providing a seamless and intuitive note-taking experience.
 
@@ -29,12 +27,6 @@ Tags:
 - Notes
 - Sticky-Notes
 - Todo
-ReleaseNotesUrl: https://vovsoft.com/version-history/visual-notes/
-Documentations:
-- DocumentLabel: Visual Notes Help
-  DocumentUrl: https://vovsoft.com/help/visual-notes/
-ManifestType: defaultLocale
-ManifestVersion: 1.12.0
 ReleaseNotes: |-
   Visual Notes 1.6 (2023-05-20)
   - Supported multi-line notes
@@ -44,3 +36,9 @@ ReleaseNotes: |-
   - Fixed some high-DPI issues
   - Improved installer
   - Improved icon
+ReleaseNotesUrl: https://vovsoft.com/version-history/visual-notes/
+Documentations:
+- DocumentLabel: Visual Notes Help
+  DocumentUrl: https://vovsoft.com/help/visual-notes/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

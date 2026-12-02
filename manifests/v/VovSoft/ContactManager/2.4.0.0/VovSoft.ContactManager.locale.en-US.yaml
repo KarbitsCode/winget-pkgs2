@@ -14,10 +14,7 @@ PackageUrl: https://vovsoft.com/software/contact-manager/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/contact-manager/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Contact Manager is a user-friendly software designed 
-  for desktop and laptop computers. This application streamlines the management 
-  of contact information by facilitating the seamless import and export of VCF 
-  files.
+ShortDescription: Vovsoft Contact Manager is a user-friendly software designed for desktop and laptop computers. This application streamlines the management of contact information by facilitating the seamless import and export of VCF files.
 Description: |-
   Vovsoft Contact Manager is a user-friendly software designed for desktop and laptop computers.
 
@@ -28,6 +25,10 @@ Tags:
 - Contacts
 - Manager
 - VCF
+ReleaseNotes: |-
+  Contact Manager 2.4 (2026-11-29)
+  - Added "Print Contact Details"
+  - Added "Print Full Contact List"
 ReleaseNotesUrl: https://vovsoft.com/version-history/contact-manager/
 PurchaseUrl: https://vovsoft.com/purchase/contact-manager/
 Documentations:
@@ -35,7 +36,3 @@ Documentations:
   DocumentUrl: https://vovsoft.com/help/contact-manager/
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
-ReleaseNotes: |-
-  Contact Manager 2.4 (2026-11-29)
-  - Added "Print Contact Details"
-  - Added "Print Full Contact List"

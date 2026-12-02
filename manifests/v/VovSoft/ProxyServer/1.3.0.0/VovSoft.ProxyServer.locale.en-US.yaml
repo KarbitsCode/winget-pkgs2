@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.8.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.ProxyServer
 PackageVersion: 1.3.0.0
@@ -14,10 +14,7 @@ PackageUrl: https://vovsoft.com/software/proxy-server/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/proxy-server/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Proxy Server is an easily manageable proxy server for 
-  Windows. This straightforward tool supports both HTTP and SOCKS protocols, 
-  allowing you to enhance privacy, access geo-blocked content, and test 
-  applications effortlessly.
+ShortDescription: Vovsoft Proxy Server is an easily manageable proxy server for Windows. This straightforward tool supports both HTTP and SOCKS protocols, allowing you to enhance privacy, access geo-blocked content, and test applications effortlessly.
 Description: |-
   Vovsoft Proxy Server is an easily manageable proxy server for Windows. This straightforward tool supports both HTTP and SOCKS protocols, allowing you to enhance privacy, access geo-blocked content, and test applications effortlessly. With its user-friendly interface, creating your proxy server has never been simpler.
 
@@ -36,12 +33,12 @@ Tags:
 - Proxy
 - SOCKS
 - Server
+ReleaseNotes: |-
+  Proxy Server 1.3 (2025-10-24)
+  - The application remembers last used HTTP port and SOCKS port
 ReleaseNotesUrl: https://vovsoft.com/version-history/proxy-server/
 Documentations:
 - DocumentLabel: Proxy Server Help
   DocumentUrl: https://vovsoft.com/help/proxy-server/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  Proxy Server 1.3 (2025-10-24)
-  - The application remembers last used HTTP port and SOCKS port
+ManifestVersion: 1.28.0

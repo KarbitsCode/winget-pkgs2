@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.13.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.CompareTwoTexts
 PackageVersion: 1.5.0.0
@@ -14,8 +14,7 @@ PackageUrl: https://vovsoft.com/software/compare-two-texts/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/compare-two-texts/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Compare Two Texts is a Windows software designed for 
-  comparing textual content.
+ShortDescription: Vovsoft Compare Two Texts is a Windows software designed for comparing textual content.
 Description: |-
   Vovsoft Compare Two Texts is a Windows software designed for comparing textual content.
 
@@ -28,14 +27,14 @@ Tags:
 - Compare
 - Texts
 - Word
-ReleaseNotesUrl: https://vovsoft.com/version-history/compare-two-texts/
-Documentations:
-- DocumentLabel: Compare Two Texts Help
-  DocumentUrl: https://vovsoft.com/help/compare-two-texts/
-ManifestType: defaultLocale
-ManifestVersion: 1.12.0
 ReleaseNotes: |-
   Compare Two Texts 1.5 (2026-09-24)
   - The application now displays in-line text differences
   - Added support for language files
   - Improved translation window
+ReleaseNotesUrl: https://vovsoft.com/version-history/compare-two-texts/
+Documentations:
+- DocumentLabel: Compare Two Texts Help
+  DocumentUrl: https://vovsoft.com/help/compare-two-texts/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

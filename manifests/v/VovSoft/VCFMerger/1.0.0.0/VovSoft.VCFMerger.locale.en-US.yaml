@@ -1,5 +1,5 @@
-# Created using wingetcreate 1.12.8.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.VCFMerger
 PackageVersion: 1.0.0.0
@@ -14,9 +14,7 @@ PackageUrl: https://vovsoft.com/software/vcf-merger/
 License: Freeware
 LicenseUrl: https://vovsoft.com/eula/vcf-merger/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft VCF Merger is an easy-to-use utility that lets you 
-  combine multiple vCard (.vcf) files into a single contact file, with no 
-  internet connection required — your data stays entirely on your computer.
+ShortDescription: Vovsoft VCF Merger is an easy-to-use utility that lets you combine multiple vCard (.vcf) files into a single contact file, with no internet connection required — your data stays entirely on your computer.
 Description: |-
   Vovsoft VCF Merger is an easy-to-use utility that lets you combine multiple vCard (.vcf) files into a single contact file, with no internet connection required — your data stays entirely on your computer.
 
@@ -38,12 +36,12 @@ Tags:
 - Merger
 - VCF
 - vCard
+ReleaseNotes: |-
+  VCF Merger 1.0 (2025-07-12)
+  - First public release
 ReleaseNotesUrl: https://vovsoft.com/version-history/vcf-merger/
 Documentations:
 - DocumentLabel: VCF Merger Help
   DocumentUrl: https://vovsoft.com/help/vcf-merger/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
-ReleaseNotes: |-
-  VCF Merger 1.0 (2025-07-12)
-  - First public release
+ManifestVersion: 1.28.0
