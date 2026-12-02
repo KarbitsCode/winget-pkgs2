@@ -93,7 +93,11 @@ if ($LASTEXITCODE -ne 0) {
 
 git add manifests
 git status
-git commit -m $CommitMessage
+if ($env:GITHUB_ACTIONS) {
+    git commit -m $CommitMessage --author="github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+} else {
+    git commit -m $CommitMessage
+}
 
 if ($LASTEXITCODE -ne 0) {
     Write-Error "Failed to commit changes"
