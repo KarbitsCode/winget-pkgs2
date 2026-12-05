@@ -116,8 +116,10 @@ if ($LASTEXITCODE -ne 0) {
     exit 1
 }
 
+$patToken = $env:GH_TOKEN
+if ($env:SYNC_GH_TOKEN) { $env:GH_TOKEN = $env:SYNC_GH_TOKEN }
+
 try {
-    if ($env:SYNC_GH_TOKEN) { $env:GH_TOKEN = $env:SYNC_GH_TOKEN }
     $prUrl = gh pr create `
         --title $CommitMessage `
         --body-file $prBodyFile `
@@ -142,3 +144,6 @@ Remove-Item $prBodyFile -Force
 Write-Host "PR successfully created at: $prUrl" -ForegroundColor Green
 
 Pop-Location
+
+$env:GH_TOKEN = $patToken
+powershell -ExecutionPolicy Bypass -File "$PSScriptRoot\WorkflowApprove.ps1" $prUrl
