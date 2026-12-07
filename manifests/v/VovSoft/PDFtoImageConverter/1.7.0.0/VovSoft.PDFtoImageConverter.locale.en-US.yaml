@@ -1,8 +1,8 @@
-# Created using wingetcreate 1.12.8.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created using wingetcreate 1.28.1.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.PDFtoImageConverter
-PackageVersion: 1.6.0.0
+PackageVersion: 1.7.0.0
 PackageLocale: en-US
 Publisher: VOVSOFT
 PublisherUrl: https://vovsoft.com/
@@ -14,7 +14,8 @@ PackageUrl: https://vovsoft.com/software/pdf-to-image-converter/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/pdf-to-image-converter/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: If you're looking for a simple and efficient way of turning PDF documents into image files, you can try Vovsoft PDF to Image Converter.
+ShortDescription: If you're looking for a simple and efficient way of turning 
+  PDF documents into image files, you can try Vovsoft PDF to Image Converter.
 Description: |-
   If you're looking for a simple and efficient way of turning PDF documents into image files, you can try Vovsoft PDF to Image Converter. It's a lightweight, fast and easy-to-use application capable of converting PDFs to images.
 
@@ -35,4 +36,7 @@ Documentations:
 - DocumentLabel: PDF to Image Converter Help
   DocumentUrl: https://vovsoft.com/help/pdf-to-image-converter/
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
+ReleaseNotes: |-
+  PDF to Image Converter 1.7 (2026-12-06)
+  - Implemented "Extract all images" for Pdfium

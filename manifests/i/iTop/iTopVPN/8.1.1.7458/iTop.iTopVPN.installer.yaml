@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: iTop.iTopVPN
-PackageVersion: 8.1.0.7444
+PackageVersion: 8.1.1.7458
 InstallerLocale: en-US
 InstallerType: inno
 Scope: machine
@@ -15,7 +15,7 @@ InstallationMetadata:
 Installers:
 - Architecture: x86
   InstallerUrl: https://download.itopvpn.com/installer/iTopVPN_setup_Free.exe
-  InstallerSha256: 467B4368DE4DD816ADABC6754B0A79470B2E4D6BE09D91E047DD3E47AAE703A3
+  InstallerSha256: 65A47EBDF8BE0C86701C3EA8B511BCFCEEF1B6EE69FE817E8E54252CC70ED9F9
 ManifestType: installer
 ManifestVersion: 1.28.0
-ReleaseDate: 2026-11-23
+ReleaseDate: 2026-12-07
