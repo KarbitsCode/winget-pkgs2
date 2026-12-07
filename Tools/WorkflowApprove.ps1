@@ -46,9 +46,9 @@ for ($i = 0; $i -lt 12; $i++) {
         $done += $run.id
     }
 
-    # Stop when it approved something and nothing new showed up for 20 seconds
+    # Stop when it approved something and nothing new showed up for 10 seconds
     if ($new.Count -gt 0) { $quiet = 0 } elseif ($done.Count -gt 0) { $quiet++ }
-    if ($quiet -ge 4) { break }
+    if ($quiet -ge 2) { break }
 
     Start-Sleep -Seconds 5
 }
