@@ -14,11 +14,8 @@ License: GPL-3.0-or-later WITH OpenSSL-exception
 LicenseUrl: https://github.com/TDesktop-x64/tdesktop/blob/dev/LICENSE
 Copyright: Copyright (c) 2014-2026 The Telegram Desktop Authors
 CopyrightUrl: https://github.com/TDesktop-x64/tdesktop/blob/dev/LEGAL
-ShortDescription: Unofficial Telegram Desktop client with extra features and 
-  enhancements.
-Description: 64Gram is an unofficial fork of Telegram Desktop that provides 
-  native 64-bit builds along with several additional features, UI 
-  customizations, and quality-of-life enhancements.
+ShortDescription: Unofficial Telegram Desktop client with extra features and enhancements.
+Description: 64Gram is an unofficial fork of Telegram Desktop that provides native 64-bit builds along with several additional features, UI customizations, and quality-of-life enhancements.
 Moniker: 64gram
 Tags:
 - chat
@@ -28,6 +25,9 @@ Tags:
 - messenger
 - tdesktop
 - telegram
+ReleaseNotes: |-
+  v1.2.14 (TDesktop v7.4.7)
+  - No changelog :)
 ReleaseNotesUrl: https://github.com/TDesktop-x64/tdesktop/releases/tag/v1.2.14
 InstallationNotes: |-
   The application data path has changed in v1.2.13.
@@ -40,6 +40,3 @@ Documentations:
   DocumentUrl: https://github.com/TDesktop-x64/tdesktop/blob/dev/features.md
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
-ReleaseNotes: |-
-  v1.2.14 (TDesktop v7.4.7)
-  - No changelog :)
