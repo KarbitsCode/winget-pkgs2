@@ -33,13 +33,6 @@ Tags:
 - Desktop
 - Notes
 - Sticky
-ReleaseNotesUrl: https://vovsoft.com/version-history/vov-sticky-notes/
-PurchaseUrl: https://vovsoft.com/purchase/vov-sticky-notes/
-Documentations:
-- DocumentLabel: Vov Sticky Notes Help
-  DocumentUrl: https://vovsoft.com/help/vov-sticky-notes/
-ManifestType: defaultLocale
-ManifestVersion: 1.28.0
 ReleaseNotes: |-
   Vov Sticky Notes 11.2 (2026-12-06)
   - Added "Checklist" note type
@@ -47,3 +40,10 @@ ReleaseNotes: |-
   - Improved note copy
   - Fixed "Permanently Delete" bug
   - Fixed "Undo" bug
+ReleaseNotesUrl: https://vovsoft.com/version-history/vov-sticky-notes/
+PurchaseUrl: https://vovsoft.com/purchase/vov-sticky-notes/
+Documentations:
+- DocumentLabel: Vov Sticky Notes Help
+  DocumentUrl: https://vovsoft.com/help/vov-sticky-notes/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

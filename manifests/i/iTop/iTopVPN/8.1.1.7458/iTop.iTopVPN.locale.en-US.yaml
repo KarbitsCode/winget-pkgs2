@@ -15,6 +15,13 @@ LicenseUrl: https://www.itopvpn.com/eula/
 Copyright: Copyright © iTop Inc. All rights reserved.
 CopyrightUrl: https://www.itopvpn.com/terms/
 ShortDescription: FREE VPN from iTop Secures Your Online Privacy - iTop VPN
+ReleaseNotes: |-
+  v8.1 (2026-11-23)
+  - Improved VPN stability in heavily restricted regions
+  - Fixed a launch failure in certain environments
+  - Fixed occasional freezing issues in iTop VPN Mini
+  - Optimized Ads Block to filter out more ads
+  - Fixed all known bugs
 PurchaseUrl: https://www.itopvpn.com/purchase/
 Documentations:
 - DocumentLabel: Blog
@@ -25,10 +32,3 @@ Documentations:
   DocumentUrl: https://www.itopvpn.com/user-manual/itop-vpn-for-windows/
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
-ReleaseNotes: |-
-  v8.1 (2026-11-23)
-  - Improved VPN stability in heavily restricted regions
-  - Fixed a launch failure in certain environments
-  - Fixed occasional freezing issues in iTop VPN Mini
-  - Optimized Ads Block to filter out more ads
-  - Fixed all known bugs

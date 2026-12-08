@@ -14,8 +14,7 @@ PackageUrl: https://vovsoft.com/software/pdf-to-image-converter/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/pdf-to-image-converter/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: If you're looking for a simple and efficient way of turning 
-  PDF documents into image files, you can try Vovsoft PDF to Image Converter.
+ShortDescription: If you're looking for a simple and efficient way of turning PDF documents into image files, you can try Vovsoft PDF to Image Converter.
 Description: |-
   If you're looking for a simple and efficient way of turning PDF documents into image files, you can try Vovsoft PDF to Image Converter. It's a lightweight, fast and easy-to-use application capable of converting PDFs to images.
 
@@ -30,6 +29,9 @@ Tags:
 - Converter
 - Image
 - PDF
+ReleaseNotes: |-
+  PDF to Image Converter 1.7 (2026-12-06)
+  - Implemented "Extract all images" for Pdfium
 ReleaseNotesUrl: https://vovsoft.com/version-history/pdf-to-image-converter/
 PurchaseUrl: https://vovsoft.com/purchase/pdf-to-image-converter/
 Documentations:
@@ -37,6 +39,3 @@ Documentations:
   DocumentUrl: https://vovsoft.com/help/pdf-to-image-converter/
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
-ReleaseNotes: |-
-  PDF to Image Converter 1.7 (2026-12-06)
-  - Implemented "Extract all images" for Pdfium
