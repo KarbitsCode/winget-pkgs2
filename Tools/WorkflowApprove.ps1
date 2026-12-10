@@ -24,16 +24,17 @@ $done = @()
 $failed = 0
 $quiet = 0     # looks in a row with nothing new, after the first approval
 
-for ($i = 0; $i -lt 12; $i++) {
-    # The newest commit of the PR
-    $sha = gh pr view $number --repo $repo --json headRefOid --jq .headRefOid
-    if (-not $sha) {
-        Write-Error "Cannot read PR #$number"
-        exit 1
-    }
+# The newest commit of the PR
+$sha = gh pr view $number --repo $repo --json headRefOid --jq .headRefOid
+if (-not $sha) {
+    Write-Error "Cannot read PR #$number"
+    exit 1
+}
 
-    $runs = (gh api "repos/$repo/actions/runs?status=action_required&event=pull_request&head_sha=$sha" | ConvertFrom-Json).workflow_runs
-    $new = @($runs | Where-Object { $done -notcontains $_.id })
+# At most 8 times (~25 seconds)
+for ($i = 0; $i -lt 8; $i++) {
+    $runs = @((gh api "repos/$repo/actions/runs?event=pull_request&head_sha=$sha&per_page=100" | ConvertFrom-Json).workflow_runs)
+    $new = @($runs | Where-Object { $_.status -eq 'action_required' -and $done -notcontains $_.id })
 
     foreach ($run in $new) {
         gh api -X POST "repos/$repo/actions/runs/$($run.id)/approve" | Out-Null
@@ -46,11 +47,14 @@ for ($i = 0; $i -lt 12; $i++) {
         $done += $run.id
     }
 
-    # Stop when it approved something and nothing new showed up for 10 seconds
-    if ($new.Count -gt 0) { $quiet = 0 } elseif ($done.Count -gt 0) { $quiet++ }
-    if ($quiet -ge 2) { break }
+    # Runs exist and none are waiting
+    if ($runs.Count -gt 0 -and $done.Count -eq 0 -and $new.Count -eq 0) { break }
 
-    Start-Sleep -Seconds 5
+    # Stop when it approved something and nothing new showed up for about 9 seconds
+    if ($new.Count -gt 0) { $quiet = 0 } elseif ($done.Count -gt 0) { $quiet++ }
+    if ($quiet -ge 3) { break }
+
+    Start-Sleep -Seconds 2
 }
 
 if ($done.Count -eq 0) { Write-Host "No runs waiting for approval on PR #$number" }
