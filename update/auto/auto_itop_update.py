@@ -49,9 +49,9 @@ def run(*, is_main=(__name__ == "__main__")):
                 package_path = "/".join([package_name[0].lower(), *package_name.split(".")])
                 manifest = github_fetch(f"repos/microsoft/winget-pkgs/contents/manifests/{package_path}/{version}/{package_name}.installer.yaml").json()
                 installers[version] = dict(re.findall(r"InstallerUrl:\s*(\S+)\s+InstallerSha256:\s*(\S+)", base64.b64decode(manifest["content"]).decode("utf-8")))
+            log(f"Found older versions for {package_name}: {versions[:-1]}")
             for version in versions[:-1]:
                 # if two or more versions has the same installer url but different hash, the older one will get removed
-                log(f"Found older versions for {package_name}: {versions[:-1]}")
                 if any(installers[versions[-1]].get(url, sha) != sha for url, sha in installers[version].items()):
                     log(f"Queueing package removal for {package_name} version: {version}")
                     remove_package(package_name, version, "Installer hash mismatch")
