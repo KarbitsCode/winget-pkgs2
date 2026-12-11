@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.TreeNotes
-PackageVersion: 3.7.0.0
+PackageVersion: 4.0.0.0
 PackageLocale: en-US
 Publisher: VOVSOFT
 PublisherUrl: https://vovsoft.com/
@@ -14,7 +14,9 @@ PackageUrl: https://vovsoft.com/software/tree-notes/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/tree-notes/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Tree Notes is a hierarchical note-taking application designed to enhance your organizational efficiency and streamline your information management process.
+ShortDescription: Vovsoft Tree Notes is a hierarchical note-taking application 
+  designed to enhance your organizational efficiency and streamline your 
+  information management process.
 Description: |-
   Vovsoft Tree Notes is a hierarchical note-taking application designed to enhance your organizational efficiency and streamline your information management process. This powerful software provides users with a user-friendly platform to create, organize, and access their notes effortlessly.
 
@@ -29,11 +31,6 @@ Tags:
 - Notes
 - Tools
 - Tree
-ReleaseNotes: |-
-  Tree Notes 3.7 (2026-11-22)
-  - Added "Export to PDF"
-  - Improved backup
-  - Improved print
 ReleaseNotesUrl: https://vovsoft.com/version-history/tree-notes/
 PurchaseUrl: https://vovsoft.com/purchase/tree-notes/
 Documentations:
@@ -41,3 +38,8 @@ Documentations:
   DocumentUrl: https://vovsoft.com/help/tree-notes/
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
+ReleaseNotes: |-
+  Tree Notes 4.0 (2026-12-11)
+  - Supported language files
+  - Added "Automatic Spell Check" menu item
+  - Fixed "Export to" menu items
