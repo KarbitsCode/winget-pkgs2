@@ -23,6 +23,7 @@ if (-not $PR) {
 $done = @()
 $failed = 0
 $quiet = 0     # looks in a row with nothing new, after the first approval
+$free = 0      # looks in a row where every run had already started on its own
 
 # The newest commit of the PR
 $sha = gh pr view $number --repo $repo --json headRefOid --jq .headRefOid
@@ -47,8 +48,12 @@ for ($i = 0; $i -lt 8; $i++) {
         $done += $run.id
     }
 
-    # Runs exist and none are waiting
-    if ($runs.Count -gt 0 -and $done.Count -eq 0 -and $new.Count -eq 0) { break }
+    # Nothing needs approval only when every run is already running or finished,
+    # and that stays true for 3 looks in a row. A run that is still queued, or a
+    # workflow that has not been created yet can still show up as waiting
+    $started = @($runs | Where-Object { $_.status -in 'in_progress', 'completed' })
+    if ($done.Count -eq 0 -and $runs.Count -gt 0 -and $started.Count -eq $runs.Count) { $free++ } else { $free = 0 }
+    if ($free -ge 3) { break }
 
     # Stop when it approved something and nothing new showed up for about 9 seconds
     if ($new.Count -gt 0) { $quiet = 0 } elseif ($done.Count -gt 0) { $quiet++ }
