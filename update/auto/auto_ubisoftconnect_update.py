@@ -36,7 +36,7 @@ def run(*, is_main=(__name__ == "__main__")):
         else:
             options = ""
         log(f"Queueing package submission for {package_name} version: {new_version}")
-        submit_package("wingetcreate", new_version_folder, options)
+        submit_package("wingetcreate", new_version_folder, options, restore=package_folder)
         changes.append({"package": package_name, "before": old_version_folder.name, "after": new_version, "submission_key": str(new_version_folder)})
     
     if is_main:

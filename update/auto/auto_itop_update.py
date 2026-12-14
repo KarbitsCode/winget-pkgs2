@@ -38,7 +38,7 @@ def run(*, is_main=(__name__ == "__main__")):
         except Exception as e:
             log(f"{"::warning title=Release Notes::" if os.getenv("GITHUB_ACTIONS") else ""}Failed to generate release notes for {package_name} version: {new_version}. Error: {e}")
         log(f"Queueing package submission for {package_name} version: {new_version}")
-        submit_package("wingetcreate", new_version_folder)
+        submit_package("wingetcreate", new_version_folder, restore=package_folder)
         changes.append({"package": package_name, "before": old_version_folder.name, "after": new_version, "submission_key": str(new_version_folder)})
     
     remote_versions = get_current_versions(itop_dir)

@@ -31,7 +31,7 @@ def run(*, is_main=(__name__ == "__main__")):
             f"\"{sys.executable}\" update\\releasenotes\\releasenotes_{updater}.py {new_version_folder} --no-backup"
         )
         log(f"Queueing package submission for {package_name} version: {new_version}")
-        submit_package("wingetcreate", new_version_folder)
+        submit_package("wingetcreate", new_version_folder, restore=new_version_folder)
         changes.append({"package": package_name, "before": "—", "after": new_version, "submission_key": str(new_version_folder)})
     
     if is_main:

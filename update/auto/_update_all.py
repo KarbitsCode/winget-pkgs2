@@ -149,7 +149,7 @@ def get_current_versions(package_path):
     return {pkg: sorted(vers, key=version_key) for pkg, vers in sorted(packages.items())}
 
 def remove_package(package_name, version, reason):
-    _submit_q.append((f"komac remove {package_name} --version {version} --reason \"{reason}\" --submit", f"{package_name}@{version}"))
+    _submit_q.append((f"komac remove {package_name} --version {version} --reason \"{reason}\" --submit", f"{package_name}@{version}", None))
 
 def update_package(updater, batch_args, replace=""):
     run_with_stream(
@@ -160,7 +160,7 @@ def update_package(updater, batch_args, replace=""):
         if replace.is_dir() and any(p.is_dir() and p != replace for p in replace.parent.iterdir()):
             shutil.rmtree(replace)
 
-def submit_package(tool, version_folder, options=""):
+def submit_package(tool, version_folder, options="", *, restore):
     if tool == "wingetcreate":
         command = "wingetcreate submit --no-open"
     elif tool == "komac":
@@ -179,12 +179,13 @@ def submit_package(tool, version_folder, options=""):
         run_with_stream(
             f"git add {version_folder.parent} && git --no-pager diff --color=always HEAD {version_folder if sum(p.is_dir() for p in version_folder.iterdir()) > 1 else version_folder.parent}"
         )
-        _submit_q.append((f"{command} {version_folder} {options}", version_folder))
+        # restore folder to roll back if this submission fails.
+        _submit_q.append((f"{command} {version_folder} {options}", version_folder, restore))
 
 def submit_flush():
-    for command, version_folder in _submit_q:
+    for command, version_folder, restore in _submit_q:
         try:
-            with _submission_snapshot(version_folder):
+            with _submission_snapshot(version_folder, restore):
                 log(f"Submitting {f"removal of {version_folder}" if "@" in str(version_folder) else version_folder}...")
                 submit_output = run_with_stream(
                     f"{command}"
@@ -204,18 +205,17 @@ def sync_manifests():
     )
 
 @contextmanager
-def _submission_snapshot(version_folder):
+def _submission_snapshot(version_folder, restore):
     # Removal submissions has no changes
     if "@" in str(version_folder):
         yield
         return
 
-    package_folder = Path(version_folder).parent
     try:
         yield
     except Exception:
         run_with_stream(
-            f"git restore --source=HEAD --staged --worktree -- {package_folder} && git clean -fd -- {package_folder}"
+            f"git restore --source=HEAD --staged --worktree -- {restore} && git clean -fd -- {restore}"
         )
         raise
 
