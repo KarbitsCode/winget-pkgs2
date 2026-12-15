@@ -1,8 +1,8 @@
-# Created with komac v2.17.2
+# Created using wingetcreate 1.28.1.0
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: VovSoft.KeystrokeVisualizer
-PackageVersion: 3.4.0.0
+PackageVersion: 4.0.0.0
 PackageLocale: en-US
 Publisher: VOVSOFT
 PublisherUrl: https://vovsoft.com/
@@ -14,7 +14,9 @@ PackageUrl: https://vovsoft.com/software/keystroke-visualizer/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/keystroke-visualizer/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft Keystroke Visualizer can show keys on your screen on top of everything. It can be very useful for presentations or creating software demonstration videos.
+ShortDescription: Vovsoft Keystroke Visualizer can show keys on your screen on 
+  top of everything. It can be very useful for presentations or creating 
+  software demonstration videos.
 Description: |-
   Vovsoft Keystroke Visualizer can show keys on your screen on top of everything. It can be very useful for presentations or creating software demonstration videos. Small texts will pop-up in the bottom-right corner or anywhere you move. It is a simple keypress OSD (on-screen display) software that can show what the demonstrator has typed or keys pressed.
 
@@ -24,9 +26,6 @@ Description: |-
 Tags:
 - Keystroke
 - Visualizer
-ReleaseNotes: |-
-  Keystroke Visualizer 3.4 (2025-11-25)
-  - Fixed redundant application name refresh on every FormShow event
 ReleaseNotesUrl: https://vovsoft.com/version-history/keystroke-visualizer/
 PurchaseUrl: https://vovsoft.com/purchase/keystroke-visualizer/
 Documentations:
@@ -34,3 +33,15 @@ Documentations:
   DocumentUrl: https://vovsoft.com/help/keystroke-visualizer/
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
+ReleaseNotes: |-
+  Keystroke Visualizer 4.0 (2026-12-15)
+  - Added "Keycaps" display style
+  - Added keystroke history
+  - Added "Opacity" setting
+  - Added "Use Arrow Symbols" option
+  - Added settings button
+  - Added hold indicator for pressed keys
+  - Added repeat counter for repeated keys and key combinations
+  - Supported all keyboard layouts
+  - Supported numpad, F13-F24, media and browser keys
+  - Fixed some high-DPI issues
