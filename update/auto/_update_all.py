@@ -121,14 +121,25 @@ def check_mismatches(package_folder):
     
     return files, urls, packages
 
-def check_releases(repo):
-    response = github_fetch(f"repos/{repo}/releases", {"per_page": 100})
-    releases = response.json()
-    return [
-        release["tag_name"].removeprefix("v")
-        for release in releases
-        if not release["draft"] and not release["prerelease"]
-    ]
+def check_releases(repo, pages=1, until=None):
+    # pages: max pages to fetch (None = no limit)
+    # until: called with each page's versions, return True to stop
+    versions = []
+    page = 1
+    while pages is None or page <= pages:
+        releases = github_fetch(f"repos/{repo}/releases", {"per_page": 100, "page": page}).json()
+        if not releases:
+            break
+        page_versions = [
+            release["tag_name"].removeprefix("v")
+            for release in releases
+            if not release["draft"] and not release["prerelease"]
+        ]
+        versions.extend(v for v in page_versions if v not in versions)
+        if len(releases) < 100 or (page_versions and until and until(page_versions)):
+            break
+        page += 1
+    return versions
 
 def get_current_versions(package_path):
     ref = package_path.as_posix().strip("/")
