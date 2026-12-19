@@ -3,13 +3,19 @@ def run(*, is_main=(__name__ == "__main__")):
     updater = selfname.lstrip("_").removeprefix("auto_")
     
     log("Checking releases...")
-    versions = check_releases("electron/electron")
     electron_dir = Path("manifests\\o\\OpenJS\\Electron")
     tracked_majors = {
         folder.name
         for folder in electron_dir.iterdir()
         if folder.is_dir()
     }
+    lowest_major = min(int(major) for major in tracked_majors)
+    # page back until a whole page is older than the lowest tracked major
+    versions = check_releases(
+        "electron/electron",
+        pages=None,
+        until=lambda page: all(int(v.split(".", 1)[0]) < lowest_major for v in page),
+    )
     existing = {
         folder.name
         for major in electron_dir.iterdir()
@@ -23,7 +29,7 @@ def run(*, is_main=(__name__ == "__main__")):
         if version not in existing
         and version.split(".", 1)[0] in tracked_majors
     ]
-    new_versions = list(reversed(new_versions))
+    new_versions.sort(key=version_key)
     log(f"Found {len(new_versions)} new Electron release(s).")
     changes = []
     
