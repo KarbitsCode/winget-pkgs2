@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: IObit.AdvancedSystemCare
-PackageVersion: 20.1.0.292
+PackageVersion: 20.1.0.293
 InstallerLocale: en-US
 InstallerType: inno
 Scope: machine
@@ -21,7 +21,7 @@ ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   InstallerUrl: https://cdn.iobit.com/dl/advanced-systemcare-setup.exe
-  InstallerSha256: 0A4FA5F90BA1EB7467C2D175BC2CF5CF8D1B6979D7C2592B6E5319B4E48EF205
+  InstallerSha256: 28AB17C6F0F818AE74BC5CB4FEC15FCF486BE7847532F1566C1962AFACDE89DE
 ManifestType: installer
 ManifestVersion: 1.28.0
-ReleaseDate: 2026-12-14
+ReleaseDate: 2026-12-23
