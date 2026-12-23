@@ -112,6 +112,9 @@ def fetch(url, **kwargs):
 def asked_latest_version():
     return "--latest-version" in sys.argv
 
+def asked_versions_list():
+    return "--all-versions" in sys.argv
+
 def create_backup(output):
     if "--no-backup" not in sys.argv:
         log("Creating backup...")
