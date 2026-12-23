@@ -160,7 +160,13 @@ def get_current_versions(package_path):
     return {pkg: sorted(vers, key=version_key) for pkg, vers in sorted(packages.items())}
 
 def remove_package(package_name, version, reason):
-    _submit_q.append((f"komac remove {package_name} --version {version} --reason \"{reason}\" --submit", f"{package_name}@{version}", None))
+    found_pr = json.loads(run_without_stream(
+        f"powershell -ExecutionPolicy Bypass -File Tools\\GitHubPRSearch.ps1 manifests\\{package_name[0]}\\{package_name.replace('.', '\\')}\\{version}"
+    ))
+    if found_pr:
+        log(f"::warning title=Duplicate PR::{package_name}@{version} found in already opened PR(s): {', '.join(str(i['number']) for i in found_pr)}")
+    else:
+        _submit_q.append((f"komac remove {package_name} --version {version} --reason \"{reason}\" --submit", f"{package_name}@{version}", None))
 
 def update_package(updater, batch_args, replace=""):
     run_with_stream(
@@ -178,6 +184,9 @@ def submit_package(tool, version_folder, options="", *, restore):
         command = "komac submit --submit"
     else:
         raise ValueError(f"Unknown submission tool: {tool}")
+    
+    if not restore or Path("manifests") not in Path(restore).parents or not Path(restore).is_dir():
+        raise ValueError(f"Invalid restore path: {restore}")
     
     found_pr = json.loads(run_without_stream(
         f"powershell -ExecutionPolicy Bypass -File Tools\\GitHubPRSearch.ps1 {version_folder}"
