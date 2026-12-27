@@ -1,5 +1,5 @@
-# Created with komac v2.16.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Wakatime.CLIWakatime
 PackageVersion: 2.26.13
@@ -27,4 +27,4 @@ Installers:
   InstallerUrl: https://github.com/wakatime/wakatime-cli/releases/download/v2.26.13/wakatime-cli-windows-arm64.zip
   InstallerSha256: 308F1A9F7A33A9A2BA4672767C8294EC4AC4CF509536E23E86E52E10B9C36779
 ManifestType: installer
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
