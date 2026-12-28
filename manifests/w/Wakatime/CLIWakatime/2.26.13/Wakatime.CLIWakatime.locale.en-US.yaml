@@ -1,5 +1,5 @@
-# Created with komac v2.16.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Wakatime.CLIWakatime
 PackageVersion: 2.26.13
@@ -29,4 +29,4 @@ ReleaseNotes: |-
   - SQLite parsers get a config with the global cutoff and no checkpoint #1597
 ReleaseNotesUrl: https://github.com/wakatime/wakatime-cli/releases/tag/v2.26.13
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0

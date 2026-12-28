@@ -33,6 +33,12 @@ Tags:
 - Desktop
 - Notes
 - Sticky
+ReleaseNotes: |-
+  Vov Sticky Notes 11.3 (2026-12-24)
+  - Added "Numbering" as a right-click item to the "Bullets" button
+  - Added hints to the rich-text buttons
+  - Improved the popup menus
+  - Fixed an empty checklist bug
 ReleaseNotesUrl: https://vovsoft.com/version-history/vov-sticky-notes/
 PurchaseUrl: https://vovsoft.com/purchase/vov-sticky-notes/
 Documentations:
@@ -40,9 +46,3 @@ Documentations:
   DocumentUrl: https://vovsoft.com/help/vov-sticky-notes/
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
-ReleaseNotes: |-
-  Vov Sticky Notes 11.3 (2026-12-24)
-  - Added "Numbering" as a right-click item to the "Bullets" button
-  - Added hints to the rich-text buttons
-  - Improved the popup menus
-  - Fixed an empty checklist bug
