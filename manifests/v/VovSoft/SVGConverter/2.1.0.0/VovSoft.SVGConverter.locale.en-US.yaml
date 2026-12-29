@@ -13,7 +13,9 @@ PackageUrl: https://vovsoft.com/software/svg-converter/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/svg-converter/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft SVG Converter is an offline batch tool to vectorize images to SVG or rasterize vectors to PNG, JPEG, and PDF securely with no upload limits.
+ShortDescription: Vovsoft SVG Converter is an offline batch tool to vectorize 
+  images to SVG or rasterize vectors to PNG, JPEG, and PDF securely with no 
+  upload limits.
 Description: |-
   Vovsoft SVG Converter is a comprehensive desktop utility designed for seamlessly transforming images between raster and vector formats.
 
@@ -56,3 +58,6 @@ Documentations:
   DocumentUrl: https://vovsoft.com/help/svg-converter/
 ManifestType: defaultLocale
 ManifestVersion: 1.12.0
+ReleaseNotes: |-
+  SVG Converter 2.1 (2026-10-30)
+  - Improved drag and drop

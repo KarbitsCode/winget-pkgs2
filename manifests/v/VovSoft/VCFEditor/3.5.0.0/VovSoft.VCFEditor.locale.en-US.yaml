@@ -14,8 +14,7 @@ PackageUrl: https://vovsoft.com/software/vcf-editor/
 License: Proprietary
 LicenseUrl: https://vovsoft.com/eula/vcf-editor/
 Copyright: VOVSOFT.COM © 2015 - 2026
-ShortDescription: Vovsoft VCF Editor is a powerful, offline tool designed for 
-  managing and editing vCard files (VCF) on Windows.
+ShortDescription: Vovsoft VCF Editor is a powerful, offline tool designed for managing and editing vCard files (VCF) on Windows.
 Description: |-
   Vovsoft VCF Editor is a powerful, offline tool designed for managing and editing vCard files (VCF) on Windows. Running locally on the user’s computer, it ensures privacy and security by processing all data offline without the need for an internet connection. This makes it ideal for users who prioritize keeping their contact information private and secure.
 
@@ -28,6 +27,9 @@ Tags:
 - Editor
 - VCF
 - vCard
+ReleaseNotes: |-
+  VCF Editor 3.5 (2026-12-28)
+  - Improved FN value handling
 ReleaseNotesUrl: https://vovsoft.com/version-history/vcf-editor/
 PurchaseUrl: https://vovsoft.com/purchase/vcf-editor/
 Documentations:
@@ -35,6 +37,3 @@ Documentations:
   DocumentUrl: https://vovsoft.com/help/vcf-editor/
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
-ReleaseNotes: |-
-  VCF Editor 3.5 (2026-12-28)
-  - Improved FN value handling
