@@ -1,4 +1,4 @@
-# Created with komac v2.16.0
+# Created with komac v2.17.2
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: SergeyFilippov.RegistryFinder
@@ -12,10 +12,9 @@ Author: Sergey Filippov
 PackageName: Registry Finder
 PackageUrl: https://registry-finder.com/
 License: Freeware
-LicenseUrl: https://registry-finder.com/License.txt
+LicenseUrl: https://registry-finder.com/license-file.txt
 Copyright: © 2014-2026 Sergey Filippov
-ShortDescription: An improved replacement for the built-in Windows registry 
-  editor
+ShortDescription: An improved replacement for the built-in Windows registry editor
 Description: |-
   Registry Finder is an improved replacement for the built-in Windows registry editor. It has many features that makes working with registry more productive, comfortable and safe, including:
 
@@ -41,21 +40,13 @@ Description: |-
   Full name of the key can be copied to clipboard.
 Tags:
 - editor
+- finder
 - portable
 - regedit
 - registry
-- finder
 - replace
 - search
 - tweak
-ReleaseNotesUrl: https://registry-finder.com/version_history.html
-Documentations:
-- DocumentLabel: Screenshots
-  DocumentUrl: https://registry-finder.com/screenshots.html
-- DocumentLabel: Translations
-  DocumentUrl: https://registry-finder.com/translations.html
-ManifestType: defaultLocale
-ManifestVersion: 1.28.0
 ReleaseNotes: |-
   2.62 (May 24, 2026)
   - When an offline registry file is corrupt, its corresponding key is still added and marked as corrupt. Proposed by Don Ahrens
@@ -70,3 +61,11 @@ ReleaseNotes: |-
   - Fixed an issue where the autocomplete dropdown list for the address bar used the light theme. Reported by Tang Bosheng
   - Fixed an issue where the Remove from Favorites command in the main menu was not disabled when the selected item was not in Favorites.
   - Fixed an issue where the Category Tree command could be enabled while a Registry tab was active. Reported by destiny_child
+ReleaseNotesUrl: https://registry-finder.com/version_history.html
+Documentations:
+- DocumentLabel: Screenshots
+  DocumentUrl: https://registry-finder.com/screenshots.html
+- DocumentLabel: Translations
+  DocumentUrl: https://registry-finder.com/translations.html
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
