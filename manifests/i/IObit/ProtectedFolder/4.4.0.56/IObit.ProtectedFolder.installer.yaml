@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: IObit.ProtectedFolder
-PackageVersion: 4.4.0.55
+PackageVersion: 4.4.0.56
 InstallerLocale: en-US
 InstallerType: inno
 Scope: machine
@@ -20,7 +20,7 @@ ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x86
   InstallerUrl: https://cdn.iobit.com/dl/protected-folder-setup.exe
-  InstallerSha256: 6EDEAFF86A628770D21DA9F9992C599E1F42D6E152AD6C01E2635C91CBB24F01
+  InstallerSha256: C0BAD23F21342EBC989B7FEB286C1386E52CC801D47D9BB6305A13E6309A7E52
 ManifestType: installer
 ManifestVersion: 1.28.0
-ReleaseDate: 2026-12-11
+ReleaseDate: 2026-12-30
